@@ -8,6 +8,6 @@ This wiki endeavours to compile in itself information about the setting the role
 * Basic RP guidelines
 * Technologies of the setting
 * Species that make up the setting  
-* * Their cuisine and traditions
+  * Their cuisine and traditions
 * Factions that make up the setting
 * Miscellaneous tidbits
