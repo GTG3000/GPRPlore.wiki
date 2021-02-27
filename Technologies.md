@@ -1,0 +1,1 @@
+While the setting of GPRP loosely follows general sci-fi conventions, there are a number of technologies that may be implemented differently.
