@@ -12,10 +12,6 @@ Navigation through the galaxy is accomplished by a combination of many technolog
 As travelling through subspace in any path other than direct line incurs hard to calculate distortions to the location of the exit point, most ships travel in straight lines.  
 Each travel through the same spot seems to "align" the subspace, making subsequent travels through the same path cheaper - leading to creation of subspace highways defined by the buoys.
 
-## Interdiction
-
-Developed only a few short years after the end of the FTL war with impeccable sense of timing, FTL interdiction is a suite of technologies that allows anyone with a sufficient power supply to limit FTL access directly to a chunk of space by 
-
 ## Limitations
 
 * **Ship size**  
