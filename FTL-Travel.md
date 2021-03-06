@@ -2,7 +2,7 @@ The technology that enabled modern interstellar civilization as we know it and d
 
 ## Principle
 
-Regardless of make and model of the engine, the technologies classified as FTL engines work by shifting the entire ship through [[Subspace|subspace]] to drastically shorten the travel duration; Often requiring mere days for a jump that would take light years to take the boring old way.
+Regardless of make and model of the engine, the technologies classified as FTL engines work by shifting the entire ship through [[Subspace|subspace]] to drastically shorten the travel duration, turning a journey that would take the light years to take into one of mere days.
 
 Distorting the space takes considerable energy proportional to physical size of the ship, and keeping the ship in one piece requires separate suites of technology that may drain extra power based on ship's mass.
 
