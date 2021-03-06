@@ -1,4 +1,4 @@
-The technology that enabled and defined the period of human history known as the [[FTL War|ftl-war]], FTL travel is a widely available suite of technologies developed based off ancient artefacts.
+The technology that enabled modern interstellar civilization as we know it and defined the period of human history known as the [[FTL War|ftl-war]], FTL travel is a widely available suite of technologies developed based off ancient artefacts.
 
 ## Principle
 
