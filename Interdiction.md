@@ -1,4 +1,4 @@
-Developed only a few short years after the end of the [[FTL war|ftl-war]] with impeccable sense of timing, FTL interdiction is a suite of technologies that allows anyone with a sufficient power supply to limit FTL access directly to a chunk of space for anyone not on their friendlist.
+Developed only a few short years after the end of the [[FTL War|ftl-war]] with impeccable sense of timing, FTL interdiction is a suite of technologies that allows anyone with a sufficient power supply to limit FTL access directly to a chunk of space for anyone not on their friendlist.
 
 ## Principle
 
