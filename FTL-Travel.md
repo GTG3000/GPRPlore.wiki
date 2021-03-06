@@ -1,8 +1,8 @@
-The technology that enabled and defined the period of human history known as the [[FTL war|ftl-war]], ftl travel is a widely available suite of technologies developed based off ancient artefacts.
+The technology that enabled and defined the period of human history known as the [[FTL War|ftl-war]], FTL travel is a widely available suite of technologies developed based off ancient artefacts.
 
 ## Principle
 
-Regardless of make and brand of the engine, the technologies classified as FTL engines work by shifting the entire ship through [[subspace|subspace]] to drastically shorten the travel duration; Often requiring mere days for a jump that would take light years to take the boring old way.
+Regardless of make and brand of the engine, the technologies classified as FTL engines work by shifting the entire ship through [[Subspace|subspace]] to drastically shorten the travel duration; Often requiring mere days for a jump that would take light years to take the boring old way.
 
 Distorting the space takes considerable energy proportional to physical size of the ship, and keeping the ship in one piece requires separate suites of technology that may drain extra power based on ship's mass.
 
