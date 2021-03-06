@@ -15,10 +15,10 @@ Each travel through the same spot seems to "align" the subspace, making subseque
 ## Limitations
 
 * **Ship size**  
-FTL power consumption is the primary factor that dictates the design of modern spaceships as the fuel consumption raises logarithmically with the size and weight of the vessel;  
+FTL power consumption is the primary factor that dictates the design of modern spaceships as the fuel consumption increases exponentially with the volume and mass of the vessel;  
 Limiting the usage of grand megaships and allowing relatively small personal vessels to have a well established place in the universe.
 
-* **[[Interdiction|interdiction]]**
+* **[[Interdiction|interdiction]]**  
 Majority of major, minor and privately owned powers make sure to put up an interdiction field around anything they own like a possessive dog.  
 Warping to a planet often involves a good amount of time flying through regular space.
 
